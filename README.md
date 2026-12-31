@@ -1,86 +1,132 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,55:243B55,100:714B67&height=175&section=header&text=MEHEDI%20KHAN&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=PYTHON%20BACKEND%20%7C%20ODOO%20ERP%20%7C%20SOFTWARE%20ENGINEERING&descAlignY=60&descSize=14" width="100%" alt="Mehedi Khan — Python Backend and Odoo Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:1E3A5F,100:714B67&height=190&section=header&text=MEHEDI%20KHAN&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=PYTHON%20BACKEND%20%7C%20ODOO%20ERP%20%7C%20BUSINESS%20AUTOMATION&descAlignY=60&descSize=13" width="100%" alt="Mehedi Khan — Python Backend Developer and Odoo Engineer" />
 
-### I build backend systems and ERP solutions that solve real business problems.
+### Turning business requirements into reliable software.
 
-**Python Backend Developer · Odoo Developer · Full-Stack Engineer**
+**Python Backend Developer · Odoo ERP Engineer · Full-Stack Developer**
 
-[![Available for opportunities](https://img.shields.io/badge/OPEN%20TO-Software%20Opportunities-16A34A?style=for-the-badge)](mailto:mehedikhan.cse@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehedikhan-mk/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mehedikhan.cse@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/mehedikhan-mk/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mehedikhan.cse@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20%2F%20Collaborate-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/MehediMK"><img src="https://img.shields.io/badge/GitHub-View%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-📍 Bangladesh · 🌍 Interested in remote and international opportunities
+📍 Bangladesh &nbsp;·&nbsp; 🌍 Open to remote and international opportunities
 
 </div>
 
 ---
 
-## At a glance
+## 👋 About Me
 
-| **My focus** | **What I bring** |
+I'm **Mehedi Khan**, a software developer focused on **Python backend development, Odoo ERP customization, and business application engineering**.
+
+I enjoy understanding how a business operates and translating those requirements into practical software: maintainable backend logic, useful APIs, well-structured data models, and ERP workflows that support day-to-day operations.
+
+My main areas of interest are:
+
+- **Backend engineering:** Python, Django, Django REST Framework, API design, and database-driven applications.
+- **Odoo ERP development:** Custom modules, ORM models, views, access rights, business logic, and workflow automation.
+- **Business applications:** Integrations, reporting, process improvements, and SaaS product concepts.
+- **Full-stack development:** Connecting frontend interfaces with reliable backend services.
+
+## ⚡ At a Glance
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h3>🐍 Python</h3>
+      <sub>Backend development</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🏢 Odoo</h3>
+      <sub>ERP customization</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🔌 REST APIs</h3>
+      <sub>Integration & services</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🗄️ PostgreSQL</h3>
+      <sub>Data & persistence</sub>
+    </td>
+  </tr>
+</table>
+
+## 🧩 How I Can Contribute
+
+| If you need... | I can help with... |
 |---|---|
-| **Backend Engineering** | Python, Django, Django REST Framework, API development |
-| **ERP Engineering** | Odoo customization, custom modules, ORM, business workflows |
-| **Database & Integration** | PostgreSQL, SQL, API integrations, data-driven applications |
-| **Product Development** | SaaS concepts, business automation, full-stack solutions |
+| A Python backend | Django applications, DRF endpoints, backend logic, and database integration |
+| An Odoo developer | Custom modules, model/view extensions, security rules, workflows, and reports |
+| Business process automation | Translating operational requirements into ERP workflows and application features |
+| API integration | REST API development, third-party service integration, and data exchange |
+| A product-minded developer | SaaS concepts, reusable components, and practical business software |
 
-> **My value:** I connect technical implementation with business requirements—building maintainable backend services and adapting ERP systems to real operational workflows.
+## 🛠️ Technical Skills
 
-## Why work with me?
-
-- **Business-oriented development:** I focus on understanding the workflow and the problem before implementing a solution.
-- **Backend-first thinking:** I care about data models, API structure, access control, maintainability, and reliable application behaviour.
-- **ERP customization:** I work with Odoo models, views, security, business logic, and workflow extensions.
-- **Continuous improvement:** I keep learning modern backend practices and exploring scalable product architecture.
-
-## Core technology stack
+**Primary stack**
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" />
+  <img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" />
   <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/REST%20API-2F855A?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-**Also familiar with:** FastAPI · Next.js · HTML · CSS · Bootstrap · MySQL · MongoDB · Redis · AWS · Docker · Postman · Selenium
+**Frontend & web**
 
-## Selected engineering interests
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+</p>
 
-**Odoo / ERP**
-- Custom module development and model/view extensions
-- Business workflow automation and access-control rules
-- Sales, purchase, inventory, repair, and operational processes
-- Reporting, sequences, and integrations
+**Databases, tools & platforms**
 
-**Python / Backend**
-- Django applications and Django REST Framework APIs
-- Database modelling and PostgreSQL-backed services
-- Authentication, integrations, and reusable backend components
-- Scalable SaaS and business application architecture
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+</p>
 
-**Projects and experiments**
-- ERP-based business software and multi-branch SaaS concepts
-- ESP32, Wi-Fi-enabled devices, and OLED interface experiments
+**Also exploring:** FastAPI · AI integration · SaaS architecture · Docker · cloud deployment
 
-*Browse my public repositories for implementation details, source code, and current experiments. I only list verified public work here; private client work is not represented as a public project.*
+## 🏗️ Engineering Interests & Project Areas
 
-## GitHub activity
+### 🏢 Odoo ERP & Business Systems
+- Custom module development and extension of existing business workflows.
+- Python ORM, models, views, computed fields, and business validations.
+- User groups, access rights, record rules, and controlled data visibility.
+- Operational workflows across areas such as sales, purchase, inventory, and repair.
 
+### 🐍 Python Backend & APIs
+- Django and Django REST Framework application development.
+- REST API structure, authentication, serializers, and integrations.
+- Relational data modelling and PostgreSQL-backed applications.
+- Reusable backend components and maintainable application logic.
+
+### 💡 SaaS, Automation & IoT Exploration
+- ERP-based business software and multi-branch product concepts.
+- Automating repetitive business processes.
+- ESP32, Wi-Fi-enabled device experiments, and OLED interfaces.
+
+**Explore my repositories:** [github.com/MehediMK](https://github.com/MehediMK)
+
+> I keep this profile focused on verifiable skills and work areas. For a project-specific overview, check the repository README, implementation, and commit history.
+
+## 📊 GitHub Overview
 
 <div align="center">
-
-<a href="https://github.com/MehediMK">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=MehediMK&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="Mehedi Khan's GitHub statistics" />
-</a>
-<a href="https://github.com/MehediMK">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MehediMK&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</a>
 
 <a href="https://git.io/streak-stats">
   <img src="https://streak-stats.demolab.com?user=MehediMK&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
@@ -90,22 +136,30 @@
 
 </div>
 
+## ✍️ Writing & Learning
 
-## Let's build something useful
+I share technical notes and ideas on **[Medium](https://mehedi-khan.medium.com/)** and continue exploring backend engineering, ERP development, and modern software architecture.
 
-I'm interested in connecting with **engineering teams, software companies, ERP implementation partners, and founders** looking for backend development, Odoo customization, or business automation support.
+## 🤝 Hiring, Projects & Collaboration
 
-**For hiring or project discussions:**
+Looking for someone to contribute to **Python backend development, Odoo ERP customization, API integration, or business automation?**
+
+I'd be glad to discuss your requirements, understand the problem, and explore how I can contribute.
+
+<p>
+  <a href="mailto:mehedikhan.cse@gmail.com"><img src="https://img.shields.io/badge/CONTACT%20ME-Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" /></a>
+  <a href="https://www.linkedin.com/in/mehedikhan-mk/"><img src="https://img.shields.io/badge/CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+</p>
 
 - **Email:** [mehedikhan.cse@gmail.com](mailto:mehedikhan.cse@gmail.com)
 - **LinkedIn:** [linkedin.com/in/mehedikhan-mk](https://www.linkedin.com/in/mehedikhan-mk/)
-- **GitHub:** [github.com/MehediMK](https://github.com/MehediMK)
 - **Medium:** [mehedi-khan.medium.com](https://mehedi-khan.medium.com/)
+- **Facebook:** [facebook.com/MDMMHK](https://www.facebook.com/MDMMHK/)
+
+---
 
 <div align="center">
 
-**Thanks for stopping by.**
-
-*Thoughtful engineering. Practical solutions. Continuous growth. 🚀*
+*Engineering practical solutions. Learning continuously. Building with purpose. 🚀*
 
 </div>
